@@ -8,7 +8,7 @@ http://localhost:5000/v2/student-demo-app/tags/list
 
 python command not found fx
 --------------------------------
-'C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python311\\python.exe test.py'
+'"C:\\Users\\STUDENT\\anaconda3\\python.exe" app.py' 
 
 Delete the image and pull from the Registry
 ------------------------------------------------------------------
